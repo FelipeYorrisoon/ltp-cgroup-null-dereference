@@ -37,7 +37,7 @@ As a result, the function follows the expected LTP error-handling path and repor
 | Project | Linux Test Project (LTP) |
 | Source file | `lib/tst_cgroup.c` |
 | Function | `tst_cg_require()` |
-| Commit | [`9a1c2108b`](https://github.com/linux-test-project/ltp/commit/9a1c2108be9764c148c88d45a45ed8e880457216) |
+| Commit | [`34e7cdb6`](https://github.com/linux-test-project/ltp/commit/34e7cdb6bda690275cc862a7b60b148192c1f409) |
 | Status | Merged upstream |
 | Maintainer | Petr Vorel |
 
@@ -64,3 +64,8 @@ This contribution provided practical experience with:
 This repository is a technical record of the bug analysis and upstream contribution. It is not a fork or replacement for the Linux Test Project source code.
 
 The official implementation and complete project history remain in the [LTP repository](https://github.com/linux-test-project/ltp).
+
+## Repository Contents
+
+- [Technical Bug Analysis](docs/bug-analysis.md) — Detailed explanation of the root cause, original code, and corrected implementation.
+- [Upstream Patch](patches/0001-fix-null-pointer-dereference.patch) — Original patch merged into the Linux Test Project.
